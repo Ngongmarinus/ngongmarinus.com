@@ -830,7 +830,7 @@
                 <div class="reveal card-hover flex flex-col items-start bg-white dark:bg-white/5 rounded-2xl p-7 border border-gray-200 dark:border-white/10">
                     <div class="w-full flex items-center justify-between mb-5">
                         <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white"><i class="fas fa-cubes text-xl"></i></div>
-                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-accent/10 text-accent">In development</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-success/10 text-success">Live</span>
                     </div>
                     <h3 class="text-lg font-bold mb-2">Solafide React Frontend</h3>
                     <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">React client for the ERP, split into finance, HR, inventory and CRM modules behind a Node gateway. Built with the FerdsiLinks team.</p>
@@ -879,14 +879,22 @@
                         </div>
                         <div>
                             <label for="message" class="block text-sm font-medium mb-2">Message</label>
-                            <textarea id="message" name="message" rows="6" required
+                            <textarea id="message" name="message" rows="6" maxlength="1200" required
                                       class="w-full px-4 py-3 bg-white dark:bg-white/5 border border-gray-300 dark:border-white/10 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none resize-none"></textarea>
                         </div>
                         <button type="submit"
                                 class="w-full inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg shadow-primary/25">
                             <i class="fas fa-paper-plane"></i> Send Message
                         </button>
-                        <p class="text-xs text-gray-400 text-center">Opens your email client — your message is never stored on a server.</p>
+                        <p class="text-xs text-gray-500 dark:text-gray-400 text-center">Opens your email app with the message ready to send. Nothing is stored on a server.</p>
+                        <div id="mail-fallback" role="status" class="hidden p-5 rounded-xl border border-primary/30 bg-primary/5 text-sm">
+                            <p class="mb-3"><span class="font-semibold">Press send in your email app to finish.</span> If it didn't open, use one of these:</p>
+                            <div class="flex flex-wrap gap-3">
+                                <a id="mail-gmail" href="https://mail.google.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary hover:bg-primary/90 text-white font-semibold"><i class="fab fa-google"></i> Open in Gmail</a>
+                                <button id="mail-copy" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-primary text-primary font-semibold"><i class="fas fa-copy"></i> <span>Copy message</span></button>
+                            </div>
+                            <p class="mt-3 text-gray-600 dark:text-gray-300 break-all">Or write to ngongmarinus273@gmail.com</p>
+                        </div>
                     </form>
                 </div>
 
@@ -1074,17 +1082,35 @@
             });
         });
 
-        // Contact form → mailto
-        document.getElementById('contact-form').addEventListener('submit', function (e) {
-            e.preventDefault();
-            var f = this;
-            var name = f.name.value.trim(), email = f.email.value.trim(),
-                subject = f.subject.value.trim(), message = f.message.value.trim();
-            if (!name || !email || !subject || !message) return;
-            var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
-            window.location.href = 'mailto:ngongmarinus273@gmail.com?subject=' +
-                encodeURIComponent('[Portfolio] ' + subject) + '&body=' + body;
-        });
+        // Contact form → mailto, with a fallback for visitors who have no email app set up
+        (function () {
+            var to = 'ngongmarinus273@gmail.com', copyText = '';
+            var form = document.getElementById('contact-form');
+            var fallback = document.getElementById('mail-fallback');
+            var copyLabel = document.querySelector('#mail-copy span');
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var field = function (n) { return form.elements[n].value.trim(); };
+                var name = field('name'), email = field('email'), message = field('message');
+                if (!name || !email || !field('subject') || !message) return;
+                var subject = '[Portfolio] ' + field('subject');
+                // Email links need CRLF line breaks
+                var body = ('Name: ' + name + '\nEmail: ' + email + '\n\n' + message).replace(/\r?\n/g, '\r\n');
+                var su = encodeURIComponent(subject), bo = encodeURIComponent(body);
+                copyText = 'To: ' + to + '\r\nSubject: ' + subject + '\r\n\r\n' + body;
+                copyLabel.textContent = 'Copy message';
+                document.getElementById('mail-gmail').href =
+                    'https://mail.google.com/mail/?view=cm&fs=1&to=' + to + '&su=' + su + '&body=' + bo;
+                fallback.classList.remove('hidden');
+                window.location.href = 'mailto:' + to + '?subject=' + su + '&body=' + bo;
+            });
+            document.getElementById('mail-copy').addEventListener('click', function () {
+                var done = function () { copyLabel.textContent = 'Copied'; };
+                var failed = function () { copyLabel.textContent = 'Copy failed, please email me directly'; };
+                if (!navigator.clipboard) { failed(); return; }
+                navigator.clipboard.writeText(copyText).then(done, failed);
+            });
+        }());
 
         // Year
         document.getElementById('year').textContent = new Date().getFullYear();

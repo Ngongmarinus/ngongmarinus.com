@@ -17,7 +17,8 @@ A single-page, fully responsive portfolio built around real production work — 
 - **Solafide Website & Academy**: https://solafideonline.com
 - **Ballsbridge University Institute Cameroon**: https://ballsbridgeuniversity.com
 - **DJ Willy International**: https://djwillyinternational.com
-- **Tiapos Leadership** (preparing for launch) and the **Solafide React frontend** (in development)
+- **Solafide React frontend**
+- **Tiapos Leadership** (preparing for launch)
 
 ### Highlights
 
