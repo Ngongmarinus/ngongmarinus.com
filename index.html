@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ngong Marinus Ngong — Full-Stack Django Engineer & Chief Product Officer</title>
-    <meta name="description" content="Ngong Marinus Ngong — Full-Stack Django engineer and CPO at FerdsiLinks. Builder of Solafide, an OHADA/SYSCOHADA-2018 ERP for Francophone Africa and the CEMAC region.">
+    <meta name="description" content="Ngong Marinus Ngong — Full-Stack Django engineer and CPO at FerdsiLinks. Builder of Solafide, an OHADA/SYSCOHADA-2018 ERP for Francophone Africa and the CEMAC region, on web, desktop and mobile.">
     <meta name="author" content="Ngong Marinus Ngong">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Ngong Marinus Ngong — Full-Stack Django Engineer & CPO">
-    <meta property="og:description" content="Builder of Solafide, an OHADA-compliant ERP for Francophone Africa. Django · DRF · Celery · PostgreSQL · Docker.">
+    <meta property="og:description" content="Builder of Solafide, an OHADA-compliant ERP for Francophone Africa. Django · DRF · PostgreSQL · React Native · Expo.">
     <meta property="og:type" content="website">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -137,11 +137,13 @@
                     <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white shadow-lg shadow-primary/30">NM</span>
                     <span class="hidden sm:inline">Ngong Marinus</span>
                 </a>
-                <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                <div class="hidden lg:flex items-center space-x-7 text-sm font-medium">
                     <a href="#about" class="hover:text-primary transition-colors link-underline">About</a>
                     <a href="#skills" class="hover:text-primary transition-colors link-underline">Stack</a>
                     <a href="#solafide" class="hover:text-primary transition-colors link-underline">Solafide</a>
-                    <a href="#work" class="hover:text-primary transition-colors link-underline">Work</a>
+                    <a href="#mobile" class="hover:text-primary transition-colors link-underline">Mobile</a>
+                    <a href="#work" class="hover:text-primary transition-colors link-underline">Modules</a>
+                    <a href="#projects" class="hover:text-primary transition-colors link-underline">Projects</a>
                     <a href="#contact" class="hover:text-primary transition-colors link-underline">Contact</a>
                 </div>
                 <div class="flex items-center gap-2">
@@ -154,18 +156,20 @@
                        class="hidden sm:inline-flex items-center gap-2 bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors shadow-lg shadow-primary/25">
                         <i class="fas fa-arrow-up-right-from-square text-xs"></i> Live Product
                     </a>
-                    <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden w-10 h-10 rounded-lg border border-gray-200 dark:border-white/10 flex items-center justify-center">
+                    <button id="mobile-menu-btn" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-lg border border-gray-200 dark:border-white/10 flex items-center justify-center">
                         <i class="fas fa-bars"></i>
                     </button>
                 </div>
             </div>
         </div>
-        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200 dark:border-white/10 bg-white dark:bg-[#0b1020]">
+        <div id="mobile-menu" class="lg:hidden hidden border-t border-gray-200 dark:border-white/10 bg-white dark:bg-[#0b1020]">
             <div class="px-6 py-4 space-y-3 text-sm font-medium">
                 <a href="#about" class="block hover:text-primary">About</a>
                 <a href="#skills" class="block hover:text-primary">Stack</a>
                 <a href="#solafide" class="block hover:text-primary">Solafide</a>
-                <a href="#work" class="block hover:text-primary">Work</a>
+                <a href="#mobile" class="block hover:text-primary">Mobile</a>
+                <a href="#work" class="block hover:text-primary">Modules</a>
+                <a href="#projects" class="block hover:text-primary">Projects</a>
                 <a href="#contact" class="block hover:text-primary">Contact</a>
                 <a href="https://app.solafideonline.com" target="_blank" rel="noopener" class="block text-primary font-semibold">Live Product →</a>
             </div>
@@ -194,7 +198,7 @@
                 I architect and ship production ERP systems for Francophone Africa — most notably
                 <span class="font-semibold text-gray-900 dark:text-white">Solafide</span>, an
                 OHADA/SYSCOHADA-2018-compliant accounting &amp; business platform serving the CEMAC region.
-                Multi-tenant SaaS, offline-first desktop, real-time, and bilingual (FR/EN).
+                Multi-tenant SaaS, an offline-first desktop build and a native mobile app, all bilingual (FR/EN).
             </p>
             <div class="reveal flex flex-col sm:flex-row gap-4 justify-center mb-16">
                 <a href="#solafide" class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-xl shadow-primary/25">
@@ -220,8 +224,8 @@
                     <div class="text-sm text-gray-500 dark:text-gray-400 mt-1">SYSCOHADA 2018</div>
                 </div>
                 <div class="glass rounded-2xl p-5 border border-gray-200/60 dark:border-white/10">
-                    <div class="text-3xl font-display font-bold gradient-text"><span class="counter" data-target="100">0</span>%</div>
-                    <div class="text-sm text-gray-500 dark:text-gray-400 mt-1">Offline-first capable</div>
+                    <div class="text-3xl font-display font-bold gradient-text"><span class="counter" data-target="110">0</span>+</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400 mt-1">Mobile app screens</div>
                 </div>
             </div>
         </div>
@@ -235,7 +239,9 @@
                 <i class="devicon-django-plain" title="Django"></i>
                 <i class="devicon-postgresql-plain" title="PostgreSQL"></i>
                 <i class="devicon-redis-plain" title="Redis"></i>
-                <i class="devicon-celery-plain" title="Celery"></i>
+                <i class="devicon-react-original" title="React Native"></i>
+                <i class="devicon-expo-original" title="Expo"></i>
+                <i class="devicon-typescript-plain" title="TypeScript"></i>
                 <i class="devicon-docker-plain" title="Docker"></i>
                 <i class="devicon-nginx-original" title="Nginx"></i>
                 <i class="devicon-javascript-plain" title="JavaScript"></i>
@@ -251,7 +257,9 @@
                 <i class="devicon-django-plain"></i>
                 <i class="devicon-postgresql-plain"></i>
                 <i class="devicon-redis-plain"></i>
-                <i class="devicon-celery-plain"></i>
+                <i class="devicon-react-original"></i>
+                <i class="devicon-expo-original"></i>
+                <i class="devicon-typescript-plain"></i>
                 <i class="devicon-docker-plain"></i>
                 <i class="devicon-nginx-original"></i>
                 <i class="devicon-javascript-plain"></i>
@@ -327,7 +335,7 @@
                         </div>
                         <div>
                             <h4 class="text-lg font-semibold">What I ship</h4>
-                            <p class="text-gray-600 dark:text-gray-300">Multi-tenant SaaS, real-time services &amp; an offline-first desktop build</p>
+                            <p class="text-gray-600 dark:text-gray-300">Multi-tenant SaaS, native mobile apps &amp; an offline-first desktop build</p>
                         </div>
                     </div>
                 </div>
@@ -511,6 +519,31 @@
                         <span class="chip text-xs px-2.5 py-1 rounded-md bg-secondary/10 text-secondary">ratelimit</span>
                     </div>
                 </div>
+
+                <!-- Mobile -->
+                <div class="reveal md:col-span-2 lg:col-span-3 bg-white dark:bg-[#0b1020] p-7 rounded-2xl shadow-sm border border-gray-200 dark:border-white/10 card-hover">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center"><i class="fas fa-mobile-screen text-accent text-xl"></i></span>
+                        <h3 class="text-xl font-bold">Mobile</h3>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">
+                        React Native and TypeScript on Expo, talking to a first-party Django API with types generated from its OpenAPI schema.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">React Native</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">Expo SDK 58</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">Expo Router</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">TypeScript</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">TanStack Query</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">Zustand</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">Zod</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">React Hook Form</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">SQLite / SQLCipher</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">i18next FR/EN</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">Jest</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-accent/10 text-accent">EAS Build &amp; Update</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -592,6 +625,65 @@
         </div>
     </section>
 
+    <!-- Solafide Mobile -->
+    <section id="mobile" class="pb-24 scroll-mt-24">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-5 gap-10 items-center">
+                <div class="reveal lg:col-span-2">
+                    <img src="assets/solafide-app-icon.png" alt="Solafide mobile app icon" width="80" height="80" loading="lazy" class="w-20 h-20 rounded-2xl shadow-lg shadow-primary/25 mb-6">
+                    <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">New in 2026</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-5">Solafide Mobile</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-6">
+                        The ERP in your pocket. I built the React Native app and its Django mobile API so owners,
+                        accountants and cashiers can sell, invoice, approve and check their numbers from a phone,
+                        even when the network drops.
+                    </p>
+                    <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex gap-3"><i class="fas fa-check-circle text-success mt-0.5"></i><span>Same roles, plan limits and company rules as the web app</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check-circle text-success mt-0.5"></i><span>French by default, English available, light and dark themes</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check-circle text-success mt-0.5"></i><span>Automated tests and CI on every change, with signed over-the-air updates</span></li>
+                    </ul>
+                    <a href="https://solafideonline.com/mobile-app/" target="_blank" rel="noopener"
+                       class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-xl font-semibold transition-colors shadow-lg shadow-primary/25">
+                        <i class="fab fa-android"></i> See the Android app
+                    </a>
+                </div>
+                <div class="lg:col-span-3 grid sm:grid-cols-2 gap-5">
+                    <div class="reveal card-hover bg-white dark:bg-white/5 rounded-2xl p-6 border border-gray-200 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-4"><i class="fas fa-cloud-arrow-up text-primary text-lg"></i></div>
+                        <h3 class="font-bold mb-2">Works offline</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Sales, invoices, bills, purchase orders and expenses are saved on the phone and sent in order when the connection returns.</p>
+                    </div>
+                    <div class="reveal card-hover bg-white dark:bg-white/5 rounded-2xl p-6 border border-gray-200 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-4"><i class="fas fa-cash-register text-accent text-lg"></i></div>
+                        <h3 class="font-bold mb-2">Point of sale</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Catalogue, barcode scanning, discounts, cash and mobile money, receipts and register sessions.</p>
+                    </div>
+                    <div class="reveal card-hover bg-white dark:bg-white/5 rounded-2xl p-6 border border-gray-200 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-success/10 flex items-center justify-center mb-4"><i class="fas fa-circle-check text-success text-lg"></i></div>
+                        <h3 class="font-bold mb-2">Approvals &amp; reports</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Approve documents on the go and open the balance sheet, income statement, cash flow, VAT and ageing reports.</p>
+                    </div>
+                    <div class="reveal card-hover bg-white dark:bg-white/5 rounded-2xl p-6 border border-gray-200 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-secondary/10 flex items-center justify-center mb-4"><i class="fas fa-warehouse text-secondary text-lg"></i></div>
+                        <h3 class="font-bold mb-2">Stock &amp; warehouse</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Stock counts, goods receipts, picking tasks, and serial, lot and expiry lookups by scan.</p>
+                    </div>
+                    <div class="reveal card-hover bg-white dark:bg-white/5 rounded-2xl p-6 border border-gray-200 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-4"><i class="fas fa-utensils text-accent text-lg"></i></div>
+                        <h3 class="font-bold mb-2">Rentals &amp; restaurant</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Bookings, hand-out and returns for rentals; orders, kitchen tickets, till and waste for restaurants.</p>
+                    </div>
+                    <div class="reveal card-hover bg-white dark:bg-white/5 rounded-2xl p-6 border border-gray-200 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-4"><i class="fas fa-fingerprint text-primary text-lg"></i></div>
+                        <h3 class="font-bold mb-2">Secure by design</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Biometric unlock, certificate pinning and an encrypted on-device database.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Work / Module showcase (replaces fabricated testimonials) -->
     <section id="work" class="py-24 bg-gray-50 dark:bg-white/5">
         <div class="container mx-auto px-6">
@@ -651,19 +743,117 @@
                     <h3 class="text-lg font-bold mb-2">Offline Desktop Build</h3>
                     <p class="text-sm text-gray-600 dark:text-gray-300">Packaged desktop app with a pre-migrated seed DB for instant first run — no internet required.</p>
                 </div>
+                <div class="reveal card-hover bg-white dark:bg-[#0b1020] rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent to-primary flex items-center justify-center text-white mb-5"><i class="fas fa-hospital text-xl"></i></div>
+                    <h3 class="text-lg font-bold mb-2">Industry Suites</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Dedicated workspaces for hospitals, higher institutions, NGOs, construction, rentals and restaurants.</p>
+                </div>
+                <div class="reveal card-hover bg-white dark:bg-[#0b1020] rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary to-accent flex items-center justify-center text-white mb-5"><i class="fas fa-sitemap text-xl"></i></div>
+                    <h3 class="text-lg font-bold mb-2">Group Reporting &amp; Budgets</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Consolidated reports across companies, budget vs actual, and optional analytical accounting.</p>
+                </div>
+                <div class="reveal card-hover bg-white dark:bg-[#0b1020] rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-success to-accent flex items-center justify-center text-white mb-5"><i class="fas fa-cloud-arrow-up text-xl"></i></div>
+                    <h3 class="text-lg font-bold mb-2">Cloud Backup</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Per-company backups to Google Drive, OneDrive and Backblaze B2.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other projects -->
+    <section id="projects" class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="reveal text-center mb-16">
+                <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Projects</p>
+                <h2 class="text-3xl md:text-5xl font-bold mb-5">More of my work</h2>
+                <div class="w-24 h-1 rounded bg-gradient-to-r from-primary to-accent mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="reveal card-hover md:col-span-2 flex flex-col items-start bg-white dark:bg-white/5 rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-full flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white"><i class="fas fa-graduation-cap text-xl"></i></div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-success/10 text-success">Live</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Solafide Website &amp; Academy</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">Marketing site, partner portal and pricing, plus a bilingual learning platform with courses, certification, certificate verification and community rooms. Built with the FerdsiLinks team.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Django 5</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Tailwind CSS</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Cloudinary</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Web Push</span>
+                    </div>
+                    <a href="https://solafideonline.com" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:underline">Visit site <i class="fas fa-arrow-up-right-from-square text-xs"></i><span class="sr-only">: Solafide Website &amp; Academy</span></a>
+                </div>
+                <div class="reveal card-hover flex flex-col items-start bg-white dark:bg-white/5 rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-full flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white"><i class="fas fa-building-columns text-xl"></i></div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-success/10 text-success">Live</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Ballsbridge University Institute Cameroon</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">University website with admissions, news, faculty pages and student and teacher portals, all editable by staff.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Django 5.2</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">MySQL</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">WhiteNoise</span>
+                    </div>
+                    <a href="https://ballsbridgeuniversity.com" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:underline">Visit site <i class="fas fa-arrow-up-right-from-square text-xs"></i><span class="sr-only">: Ballsbridge University Institute Cameroon</span></a>
+                </div>
+                <div class="reveal card-hover flex flex-col items-start bg-white dark:bg-white/5 rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-full flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white"><i class="fas fa-headphones text-xl"></i></div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-success/10 text-success">Live</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">DJ Willy International</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">Artist site and booking platform with a DJ network directory, custom CMS and an online store.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Django 5</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Stripe</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">PostgreSQL</span>
+                    </div>
+                    <a href="https://djwillyinternational.com" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:underline">Visit site <i class="fas fa-arrow-up-right-from-square text-xs"></i><span class="sr-only">: DJ Willy International</span></a>
+                </div>
+                <div class="reveal card-hover flex flex-col items-start bg-white dark:bg-white/5 rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-full flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white"><i class="fas fa-people-group text-xl"></i></div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-accent/10 text-accent">Preparing for launch</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Tiapos Leadership</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">Bilingual platform for coaching, training programs, events, mastermind groups and leadership assessments.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Django 5.2</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">MySQL</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Docker</span>
+                    </div>
+                </div>
+                <div class="reveal card-hover flex flex-col items-start bg-white dark:bg-white/5 rounded-2xl p-7 border border-gray-200 dark:border-white/10">
+                    <div class="w-full flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white"><i class="fas fa-cubes text-xl"></i></div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-accent/10 text-accent">In development</span>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Solafide React Frontend</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-5">React client for the ERP, split into finance, HR, inventory and CRM modules behind a Node gateway. Built with the FerdsiLinks team.</p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">React</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Vite</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Fastify</span>
+                        <span class="chip text-xs px-2.5 py-1 rounded-md bg-primary/10 text-primary">Playwright</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="py-24">
+    <section id="contact" class="py-24 bg-gray-50 dark:bg-white/5">
         <div class="container mx-auto px-6">
             <div class="reveal text-center mb-16">
                 <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Contact</p>
                 <h2 class="text-3xl md:text-5xl font-bold mb-5">Let's build something solid</h2>
                 <div class="w-24 h-1 rounded bg-gradient-to-r from-primary to-accent mx-auto mb-6"></div>
                 <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                    Have an ERP, fintech, or Django project for the region? I'd love to hear about it.
+                    Have an ERP, fintech, mobile or Django project for the region? I'd love to hear about it.
                 </p>
             </div>
 
@@ -771,7 +961,9 @@
                         <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
                         <li><a href="#skills" class="hover:text-primary transition-colors">Stack</a></li>
                         <li><a href="#solafide" class="hover:text-primary transition-colors">Solafide</a></li>
-                        <li><a href="#work" class="hover:text-primary transition-colors">Work</a></li>
+                        <li><a href="#mobile" class="hover:text-primary transition-colors">Mobile</a></li>
+                        <li><a href="#work" class="hover:text-primary transition-colors">Modules</a></li>
+                        <li><a href="#projects" class="hover:text-primary transition-colors">Projects</a></li>
                         <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
                     </ul>
                 </div>
@@ -781,13 +973,14 @@
                         <li>ERP &amp; accounting systems (OHADA)</li>
                         <li>Django / DRF API development</li>
                         <li>Multi-tenant SaaS architecture</li>
+                        <li>React Native mobile apps</li>
                         <li>Real-time &amp; async services</li>
                         <li>DevOps &amp; cloud deployment</li>
                     </ul>
                 </div>
             </div>
             <div class="border-t border-white/10 mt-10 pt-8 text-center text-gray-400">
-                <p>© <span id="year">2026</span> Ngong Marinus Ngong. Built with Django &amp; modern web technologies.</p>
+                <p>© <span id="year">2026</span> Ngong Marinus Ngong. Built with HTML, Tailwind CSS &amp; JavaScript.</p>
             </div>
         </div>
     </footer>
@@ -853,7 +1046,7 @@
 
         // Typed role rotation
         (function () {
-            var roles = ['Full-Stack Django Engineer', 'Product Architect', 'ERP Systems Builder', 'Fintech for Francophone Africa'];
+            var roles = ['Full-Stack Django Engineer', 'React Native Developer', 'Product Architect', 'ERP Systems Builder', 'Fintech for Francophone Africa'];
             var el = document.getElementById('typed'), i = 0, char = 0, deleting = false;
             var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             if (reduce) return;

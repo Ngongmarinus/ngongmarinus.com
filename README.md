@@ -10,9 +10,18 @@ Personal portfolio of **Ngong Marinus Ngong** — Full-Stack Django Engineer and
 
 A single-page, fully responsive portfolio built around real production work — most notably **Solafide (SOAS)**, a multi-tenant, offline-first, bilingual (FR/EN) accounting & business platform.
 
+### Work featured
+
+- **Solafide (SOAS)**: OHADA ERP, web and offline desktop
+- **Solafide Mobile**: React Native / Expo app with offline sync ([Android page](https://solafideonline.com/mobile-app/))
+- **Solafide Website & Academy**: https://solafideonline.com
+- **Ballsbridge University Institute Cameroon**: https://ballsbridgeuniversity.com
+- **DJ Willy International**: https://djwillyinternational.com
+- **Tiapos Leadership** (preparing for launch) and the **Solafide React frontend** (in development)
+
 ### Highlights
 
-- ⚡ **Zero build step** — one self-contained `index.html`, deploys straight to GitHub Pages
+- ⚡ **Zero build step** — a single `index.html` plus one image in `assets/`, deploys straight to GitHub Pages
 - 🌗 **Light / dark theme** toggle (remembers your choice via `localStorage`, respects system preference)
 - 🎨 Gradient-mesh hero, glassmorphic navigation, animated counters, typed role rotation
 - 🧩 Authentic tech marquee via [Devicon](https://devicon.dev/)
@@ -30,7 +39,7 @@ A single-page, fully responsive portfolio built around real production work — 
 | Behaviour | Vanilla JavaScript (no framework) |
 | Hosting | GitHub Pages |
 
-> The **Solafide** platform showcased on the site is built with Python, Django, Django REST Framework, django-ledger, PostgreSQL, Celery, Redis, Django Channels, Docker, and more.
+> The **Solafide** platform showcased on the site is built with Python, Django, Django REST Framework, django-ledger, PostgreSQL, Celery, Redis, Django Channels, Docker, and more. The mobile app uses React Native, Expo and TypeScript.
 
 ## Run locally
 
